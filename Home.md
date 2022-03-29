@@ -9,16 +9,10 @@ The Central Library App for the simplication to book the study rooms in the Univ
 
 ## Screenshots
 <img src="https://github.com/bxs8072/cse-3311-team-1-project/blob/master/screenshots/Screenshot_1648591826.png" alt="Your image title" height = "400" width="200"/>
-<img src="https://github.com/bxs8072/cse-3311-team-1-project/blob/master/screenshots/Screenshot_1648591826.png" alt="Your image title" height = "400" width="200"/>
-<img src="https://github.com/bxs8072/cse-3311-team-1-project/blob/master/screenshots/Screenshot_1648591826.png" alt="Your image title" height = "400" width="200"/>
-<img src="https://github.com/bxs8072/cse-3311-team-1-project/blob/master/screenshots/Screenshot_1648591826.png" alt="Your image title" height = "400" width="200"/>
-<img src="https://github.com/bxs8072/cse-3311-team-1-project/blob/master/screenshots/Screenshot_1648591826.png" alt="Your image title" height = "400" width="200"/>
+<img src="https://github.com/bxs8072/cse-3311-team-1-project/blob/master/screenshots/Screenshot_1648591834.png" alt="Your image title" height = "400" width="200"/>
+<img src="https://github.com/bxs8072/cse-3311-team-1-project/blob/master/screenshots/Screenshot_1648591858.png" alt="Your image title" height = "400" width="200"/>
+<img src="https://github.com/bxs8072/cse-3311-team-1-project/blob/master/screenshots/Screenshot_1648591884.png" alt="Your image title" height = "400" width="200"/>
+<img src="https://github.com/bxs8072/cse-3311-team-1-project/blob/master/screenshots/Screenshot_1648591890.png" alt="Your image title" height = "400" width="200"/>
+<img src="https://github.com/bxs8072/cse-3311-team-1-project/blob/master/screenshots/Screenshot_1648591893.png" alt="Your image title" height = "400" width="200"/>
+<img src="https://github.com/bxs8072/cse-3311-team-1-project/blob/master/screenshots/Screenshot_1648591895.png" alt="Your image title" height = "400" width="200"/>
 
-![](https://github.com/bxs8072/cse-3311-team-1-project/blob/master/screenshots/Screenshot_1648591826.png {width=40px height=400px})
-![](https://github.com/bxs8072/cse-3311-team-1-project/blob/master/screenshots/Screenshot_1648591834.png)
-![](https://github.com/bxs8072/cse-3311-team-1-project/blob/master/screenshots/Screenshot_1648591858.png)
-![](https://github.com/bxs8072/cse-3311-team-1-project/blob/master/screenshots/Screenshot_1648591880.png)
-![](https://github.com/bxs8072/cse-3311-team-1-project/blob/master/screenshots/Screenshot_1648591884.png)
-![](https://github.com/bxs8072/cse-3311-team-1-project/blob/master/screenshots/Screenshot_1648591890.png)
-![](https://github.com/bxs8072/cse-3311-team-1-project/blob/master/screenshots/Screenshot_1648591893.png)
-![](https://github.com/bxs8072/cse-3311-team-1-project/blob/master/screenshots/Screenshot_1648591895.png)
